@@ -1,24 +1,36 @@
 # Relève
 
-Relève est un prototype SaaS mobile-first pour transmettre les consignes entre deux équipes et garder leur avancement visible jusqu’à la clôture.
+Application de suivi d’instructions d’équipe – front React + Vite, backend Node/TS avec TRPC. Connecte Google OAuth, déployée sur Netlify.
 
-## Parcours rapide
+## Description
 
-1. Connecte-toi avec ton compte Manus.
-2. Crée un espace pour ton équipe. La première personne devient responsable et obtient un code d’invitation de huit caractères.
-3. Partage ce code uniquement avec les collègues concernés; ils se connectent avec leur compte Manus puis choisissent **Rejoindre une équipe**.
-4. Ajoute une consigne, renseigne son contexte et assigne-la à un membre. Elle passe de **À prendre en charge** à **Prise en charge**, puis à **Terminée**. Les éléments terminés restent dans **Historique**.
+Relève est un prototype SaaS mobile‑first permettant de transmettre les consignes entre équipes et de suivre leur avancement jusqu’à la clôture.
 
-Une personne ne peut rejoindre qu’une seule équipe dans cette première version. Le code permet à quiconque le possède de rejoindre l’espace : évite de le publier dans un canal public. Les membres d’une équipe ne peuvent lire et modifier que les consignes de cette équipe; l’API valide également l’appartenance du responsable assigné et l’ordre des états.
+### Parcours rapide
+1. Connecte‑toi avec ton compte Google.
+2. Crée un espace pour ton équipe. Le premier utilisateur devient responsable.
+3. Partage le code d’invitation avec les membres de ton équipe.
+4. Ajoute des consignes, assigne‑les et fais‑les évoluer de **À prendre en charge** → **Prise en charge** → **Terminée**.
 
-## Stack et commandes
+## Stack
+- **Client** : React, Vite, Tailwind.
+- **API** : Express, tRPC (Google OAuth).
+- **Base de données** : Drizzle ORM, MySQL.
+- **Déploiement** : Netlify (front) + Netlify Functions (backend optional).
 
-- Client : React, Vite et Tailwind.
-- API : Express et tRPC avec les procédures d’authentification Manus.
-- Données : Drizzle ORM et MySQL géré; schéma sous `drizzle/schema.ts`, migration initiale de Relève sous `drizzle/0001_loose_bruce_banner.sql`.
-- `pnpm dev` : serveur de développement (port par défaut 3000).
-- `pnpm build` / `pnpm start` : compiler et servir le build.
-- `pnpm db:migrate` : appliquer les migrations versionnées.
-- `pnpm check` / `pnpm test` : diagnostics TypeScript et tests automatisés.
+## Commandes utiles
+```bash
+pnpm install        # installer les dépendances
+pnpm dev            # lancer le serveur de dev (vite)
+pnpm build          # compiler le projet
+pnpm start          # servir le build (Node)
+pnpm db:migrate     # appliquer les migrations DB
+pnpm test           # exécuter les tests
+```
 
-La base de développement gérée est partagée avec le déploiement; ses migrations et écritures doivent être traitées comme des changements persistants. Le prototype est dans Manus Preview et n’a pas été publié publiquement.
+## Déploiement Netlify
+```bash
+pnpm add -D netlify-cli   # installer le CLI Netlify
+netlify login
+netlify deploy --prod     # déployer la branche actuelle
+```
