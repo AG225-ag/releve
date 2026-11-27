@@ -1,6 +1,6 @@
 [build]
   command = "pnpm build"
-  publish = "dist/client"
+  publish = "dist"
 
 [functions]
   directory = "dist"
@@ -11,7 +11,7 @@
   to = "/index.html"
   status = 200
   command = "pnpm build"
-  publish = "dist/client"
+  publish = "dist"
 
 [[redirects]]
   from = "/*"
