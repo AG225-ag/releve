@@ -1,0 +1,19 @@
+[build]
+  command = "pnpm build"
+  publish = "dist/client"
+
+[functions]
+  directory = "dist"
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  command = "pnpm build"
+  publish = "dist/client"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Symbole Relève">
+  <rect x="6" y="6" width="116" height="116" rx="32" fill="#1d4037"/>
+  <path d="M31 43h55m0 0L72 29m14 14L72 57" fill="none" stroke="#edb16c" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+  <path d="M97 85H42m0 0 14 14M42 85l14-14" fill="none" stroke="#f5f4ee" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+  <circle cx="64" cy="64" r="5" fill="#edb16c"/>
+</svg>

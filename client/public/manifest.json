@@ -1,0 +1,17 @@
+{
+  "name": "Relève — Passation de consignes inter-équipes",
+  "short_name": "Relève",
+  "description": "Plateforme SaaS mobile-first de transmission de consignes, traçabilité et émargement numérique.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf9f5",
+  "theme_color": "#14382c",
+  "icons": [
+    {
+      "src": "/releve-mark.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
