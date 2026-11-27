@@ -2,7 +2,7 @@
   command = "pnpm build"
   publish = "dist"
 
-[functions]
+
   directory = "dist"
   node_bundler = "esbuild"
 
